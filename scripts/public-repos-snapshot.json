@@ -1,0 +1,146 @@
+[
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "PilotFan",
+    "description": "When your laptop sounds like it's about to take off, it might as well look the part",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2026-11-22",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "SmartToDock",
+    "description": "a GNOME Shell extension that intelligently manages and updates the pinned apps in your Ubuntu Dock",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2026-09-13",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "Tigit",
+    "description": "Generate creative Git tags and semantic version tags with random category-based names",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2026-02-06",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "granch",
+    "description": "An Out-branching TUI Tool To Enhance My Workflow",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2026-02-06",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "gimerge",
+    "description": "TUI tool built to manage git branch merges and cleanups with style",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2026-01-28",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "ContextKeyManager",
+    "description": "Register, edit, toggle, and delete custom VS Code context keys for when clauses.",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2025-11-28",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "Scribdify",
+    "description": "Firefox add-on to view Scribd content",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2025-06-28",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "Dnot",
+    "description": "A TUI-based tool to quickly select and run .csproj projects in your development environment",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2025-06-28",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "Binypt.Cli",
+    "description": "Command line utility to download data chart from Binance",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2025-02-28",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "RoGB",
+    "description": "Gnome extension to change ROGs' keyboard color",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "2025-02-10",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "Binypt.Lib",
+    "description": "Library to download chart data in bulk from Binance.",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "",
+    "pushed_at": ""
+  },
+  {
+    "owner": {
+      "login": "tejaromalius-snax"
+    },
+    "name": "Vasus",
+    "description": "VS Code extension to sync Asus's keyboard static color to workbench's status bar color",
+    "private": false,
+    "archived": false,
+    "disabled": false,
+    "updated_at": "",
+    "pushed_at": ""
+  }
+]

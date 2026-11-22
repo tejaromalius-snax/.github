@@ -1,0 +1,43 @@
+{
+  "organization": "tejaromalius-snax",
+  "name": "SNAX",
+  "division": "03",
+  "max_cards": 8,
+  "featured_names": [
+    "PilotFan",
+    "SmartToDock",
+    "Tigit",
+    "Scribdify"
+  ],
+  "colors": {
+    "bg": "#130d0c",
+    "bg2": "#241716",
+    "surface": "#31201c",
+    "raised": "#4f3027",
+    "brass": "#d4ab78",
+    "bronze": "#8b5236",
+    "copper": "#b26f4a",
+    "oxblood": "#6f1f2d",
+    "crimson": "#a34b53",
+    "bone": "#ead8c5",
+    "parchment": "#cbb49f",
+    "ash": "#a58a7c",
+    "line": "#755345",
+    "ink": "#1e1211",
+    "accent": "#c38b60"
+  },
+  "brand": {
+    "kicker": "// TEJAROMALIUS / DIVISION 03",
+    "name": "SNAX",
+    "deck": "03",
+    "domain": "THE SIDE-QUEST WORKSHOP",
+    "tagline": "SMALL IDEAS. SHARP EDGES.",
+    "voice": "CURIOUS / IMPROVISED / HANDMADE",
+    "trinity": [
+      "IDEAS",
+      "TOOLS",
+      "CURIOSITY"
+    ],
+    "accent": "#c38b60"
+  }
+}
