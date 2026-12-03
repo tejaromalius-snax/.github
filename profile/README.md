@@ -8,7 +8,7 @@
 
 **Snax** · Small experiments, useful oddities, and the occasional ridiculous idea.
 
-[Tejaromalius](https://github.com/Tejaromalius) · [Labs](https://github.com/tejaromalius-labs) · [Contributes](https://github.com/tejaromalius-contributes) · [All Repositories](https://github.com/tejaromalius-snax?tab=repositories)
+[Tejaromalius](https://github.com/Tejaromalius) · [Labs](https://github.com/tejaromalius-labs) · [Contributes](https://github.com/tejaromalius-contributes)
 
 #### [`SNAX · UTILITIES`](https://github.com/tejaromalius-snax)
 
