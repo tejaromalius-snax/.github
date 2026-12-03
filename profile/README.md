@@ -4,12 +4,13 @@
 
 </div>
 
-<sub><code>MANIFEST</code></sub>
+#### `MANIFEST`
 
-**Snax** · Small experiments, useful oddities, and the occasional ridiculous idea.<br />
-<sub><a href="https://github.com/Tejaromalius">Tejaromalius</a> · <a href="https://github.com/tejaromalius-labs">Labs</a> · <a href="https://github.com/tejaromalius-contributes">Contributes</a> · <a href="https://github.com/tejaromalius-snax?tab=repositories">All Repositories</a></sub>
+**Snax** · Small experiments, useful oddities, and the occasional ridiculous idea.
 
-<sub><a href="https://github.com/tejaromalius-snax"><code>SNAX · UTILITIES</code></a></sub>
+[Tejaromalius](https://github.com/Tejaromalius) · [Labs](https://github.com/tejaromalius-labs) · [Contributes](https://github.com/tejaromalius-contributes) · [All Repositories](https://github.com/tejaromalius-snax?tab=repositories)
+
+#### [`SNAX · UTILITIES`](https://github.com/tejaromalius-snax)
 
 <!-- REPOSITORY_REGISTRY:START -->
 <table><tbody>
