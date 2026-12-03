@@ -4,19 +4,14 @@
 
 </div>
 
-### `> cat ./manifest`
+<sub><code>MANIFEST</code></sub>
 
-A home for small experiments, useful oddities, and the occasional ridiculous idea. Explore the public projects through their original GitHub descriptions below.
+**Snax** · Small experiments, useful oddities, and the occasional ridiculous idea.<br />
+<sub><a href="https://github.com/Tejaromalius">Tejaromalius</a> · <a href="https://github.com/tejaromalius-labs">Labs</a> · <a href="https://github.com/tejaromalius-contributes">Contributes</a> · <a href="https://github.com/tejaromalius-snax?tab=repositories">All Repositories</a></sub>
 
-<div align="center"><img src="./assets/signal-axes.svg" alt="SNAX visual design principles: IDEAS / TOOLS / CURIOSITY" width="100%" /></div>
-
-<div align="center"><img src="./assets/signal-divider.svg" width="100%" alt="Decorative bronze signal divider" /></div>
-
-### `> query ./repository-registry --source=github.description`
+<sub><a href="https://github.com/tejaromalius-snax"><code>SNAX · UTILITIES</code></a></sub>
 
 <!-- REPOSITORY_REGISTRY:START -->
-<p align="right"><sub>GITHUB ABOUT → DESCRIPTION · PUBLIC METADATA · AUTO-SYNCED</sub></p>
-
 <table><tbody>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/tejaromalius-snax/PilotFan"><img src="./assets/projects/tejaromalius-snax--PilotFan.svg" alt="PilotFan: When your laptop sounds like it&#x27;s about to take off, it might as well look the part" width="100%" /></a></td>
@@ -36,13 +31,3 @@ A home for small experiments, useful oddities, and the occasional ridiculous ide
 </tr>
 </tbody></table>
 <!-- REPOSITORY_REGISTRY:END -->
-
-<div align="center"><img src="./assets/signal-divider.svg" width="100%" alt="Decorative bronze signal divider" /></div>
-
-### `> ./switch-channels`
-
-[**LABS**](https://github.com/tejaromalius-labs) &nbsp;·&nbsp; [**CONTRIBUTES**](https://github.com/tejaromalius-contributes) &nbsp;·&nbsp; [**Personal Command Deck**](https://github.com/Tejaromalius) &nbsp;·&nbsp; [**All SNAX repositories**](https://github.com/tejaromalius-snax?tab=repositories)
-
-<sub>Repository descriptions are displayed verbatim from GitHub's public repository metadata, periodically refreshed by GitHub Actions. No descriptions are inferred from source code, repository names, or private information.</sub>
-
-<div align="center"><a href="https://github.com/Tejaromalius"><img src="./assets/command-footer.svg" width="100%" alt="End of transmission" /></a></div>

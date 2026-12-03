@@ -102,8 +102,7 @@ def card(repo,i):
 def registry(repo_list):
     if not repo_list:
         return '<p><sub>No public repositories with nonempty GitHub descriptions are currently available.</sub></p>\n',set()
-    lines=[f'<p align="right"><sub>GITHUB ABOUT → DESCRIPTION · PUBLIC METADATA · AUTO-SYNCED</sub></p>',
-           '\n<table><tbody>']
+    lines=['<table><tbody>']
     used=set()
     for i in range(0,len(repo_list),2):
         lines.append('<tr>')
